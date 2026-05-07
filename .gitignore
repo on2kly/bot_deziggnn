@@ -1,1 +1,13 @@
+# Секреты
+.env
+
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+*.rs.bk
+
+# Системные
+.DS_Store
+Thumbs.db
 .env
