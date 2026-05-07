@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=/home/resel/bot_deziggnn/target/debug/build/mime_guess-96f481f919c01d26/out/mime_types_generated.rs
